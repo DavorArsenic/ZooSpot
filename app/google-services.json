@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "389413696298",
+    "project_id": "zoospot-f1226",
+    "storage_bucket": "zoospot-f1226.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:389413696298:android:4d8a1129bbe4f958b6e453",
+        "android_client_info": {
+          "package_name": "com.example.zoospot"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB7Y5133Jf1uuTsXUARHYPsL9l8p2u7sig"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
